@@ -216,3 +216,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# data (raw is re-downloaded via kagglehub, processed is regenerable from notebook)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# kagglehub cache, if it ever lands inside the repo
+.cache/
+
+# os junk
+.DS_Store
+Thumbs.db
+
+# env/secrets
+.env
+kaggle.json
